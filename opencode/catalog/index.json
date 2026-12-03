@@ -1,0 +1,18 @@
+{
+  "skills": [
+    {
+      "name": "logiprompt",
+      "version": "0.2.0",
+      "files": [
+        "SKILL.md",
+        "references/01-getting-started.md",
+        "references/02-language-reference.md",
+        "references/03-control-flow.md",
+        "references/04-examples.md",
+        "references/05-specification-roadmap.md",
+        "references/06-functions-switch-nesting.md",
+        "references/07-best-practices.md"
+      ]
+    }
+  ]
+}
